@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-classes</title>
+    <style>
+       div{
+           display: inline-block;
+           width: 200px;
+           height: 200px;
+           background-color: lightgrey;
+           border: 1px solid black;
+           text-align: center;
+
+       }
+
+
+       div:hover{
+           background-color: yellow;
+
+       }
+
+
+        div > p {
+            display: none;
+
+        }
+
+
+        div:hover > p {
+            display: block;
+
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>Exercicio de Pseudo-classes</h1>
+    <div>Caixa 01
+         <p>Você conseguiu encontrar a primeira mensagem!</p>
+    </div>
+
+    <div>Caixa 02
+        <p>Você conseguiu encontrar a segunda mensagem!</p>
+    </div>
+
+    <div>Caixa 03
+        <p>Você conseguiu encontrar a terceira mensagem!</p>
+    </div>
+</body>
+</html>

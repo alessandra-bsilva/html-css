@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+body{
+    background-color: rgba(113, 175, 113, 0.267);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color: rgba(23, 168, 23, 0.89);
+}
+
+
+h1#principal{
+     text-align: center;
+     background-color: rgba(6, 87, 6, 0.808);
+     color: white;
+}
+
+h2{
+    color: rgba(76, 161, 54, 0.507);
+}
+
+.basico{
+    color: green;
+}
+
+.intermediario{
+    color: yellow;
+}
+
+.avancado{
+    color: red;
+}
+
+em html é id = css é #
+em html é class = em css é .
