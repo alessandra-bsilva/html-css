@@ -3,22 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teste de imagem</title>
+    <title>Fundo fixo de tela</title>
     <style>
         body {
             height: 100vh;
             background-color: black;
             background-image: url(imagens/wallpaper002.jpg);
             background-position: center center;
-            background-repeat: repeat-y;
+            background-repeat: no-repeat;
             background-size: cover;
+            background-attachment: fixed;
         
+            /*Shorthand - background
+             color > image > position > repeat > size > attachment
+            */
 
+            background: black url(imagens/wallpaper002.jpg) center center no repeat cover fixed;
         }
 
         main {
             background-color: white;
-            width: 400px;
+            max-width: 400px;
             padding: 10px;
             margin: auto;
             border: 1px solid darkblue;
@@ -30,7 +35,7 @@
 <body>
     <main>
         <h1>Teste de Imagem de Fundo</h1>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam similique illum recusandae ut repellat, alias error incidunt, dolor aspernatur illo eligendi doloremque excepturi minus, perspiciatis vel quae asperiores iste culpa.lo Lorem, ipsum dolor sit amet consectetur adipisicing elit. Hic non dicta laborum inventore eos perspiciatis ea libero tempore repellat reprehenderit? Vero soluta veritatis ipsa rerum quaerat officiis vel perferendis suscipit! Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo accusantium distinctio provident vitae officiis, repellendus labore placeat nesciunt quasi porro in, quam, iste eius recusandae repellat! Saepe harum laborum tempore!</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam similique illum recusandae ut repellat, alias error incidunt, dolor aspernatur illo eligendi doloremque excepturi minus, perspiciatis vel quae asperiores iste culpa.lo Lorem, ipsum dolor sit amet consectetur adipisicing elit. Hic non dicta laborum inventore eos perspiciatis ea libero tempore repellat reprehenderit? Vero soluta veritatis ipsa rerum quaerat officiis vel perferendis suscipit! Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo accusantium distinctio provident vitae officiis, repellendus labore placeat nesciunt quasi porro in, quam, iste eius recusandae repellat! Saepe harum laborum tempore! Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae ea quos quas quam dicta recusandae asperiores vitae aliquid hic dolore beatae laboriosam qui consectetur quibusdam ullam, error architecto voluptatum cum. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda modi eius, tenetur magnam molestiae voluptates veniam unde debitis suscipit, a quibusdam veritatis error, perferendis est! Esse ratione non architecto temporibus?</p>
     </main>
 </body>
 </html>
