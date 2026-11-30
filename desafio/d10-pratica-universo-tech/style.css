@@ -1,5 +1,11 @@
 @charset "UTF-8";
 
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
 body {
     background-color: #07111F;
     font-family: Arial, Helvetica, sans-serif;
@@ -8,41 +14,68 @@ body {
 }
 
 header {
-    background-color: darkblue;
+    background-color: #31205C;
     color: white;
     text-align: center;
-    padding: 10px;
-    
+    padding-top: 40px;
+
+    }
+
+header > h1 {
+    color: white;
+    font-size: 2.5em;
+    letter-spacing: 2px;
+
 }
 
 header > p {
-    color: rgba(148, 199, 216, 0.938);
+    color: #C4B5FD;
     padding: 3px;
+    max-width: 500px;
+    margin: auto;
+    padding-right: 10px;
+    padding-left: 10px;
+    font-size: 1.1em;
+    line-height: 1.5em;
 }
 
 nav {
-    background-color: darkblue;
+    background-color: #49317D;
     font-weight: bold;
+    padding: 10px;
 }
 
 nav > a {
-    text-decoration: none;
-    background-color: rgb(12, 12, 146);
+    background-color: #31205C;
     color: white;
-    padding: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
     
     
 }
 
 nav > a:hover {
-    background-color: lightblue;
-    color: darkblue
+    background-color: #C4B5FD;
+    color: darkblue;
     
 }
 
-main article {
+
+main {
     background-color: white;
-    width: 100%;
+    min-width: 300px;
+    max-width: 1000px;
+    margin: auto;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+main article {
+    background-color: #E2E8F0;
+    max-width: 100%;
     margin: 5px;
     padding: 5px;
     border-radius: 5px;
@@ -50,7 +83,7 @@ main article {
 }
 
 main article > h2 {
-    background-color: rgb(0, 0, 161);
+    background-color: #49317D;
     color: white;
     font-size: 25px;
     padding: 5px;
@@ -58,22 +91,38 @@ main article > h2 {
 }
 
 main article > p {
-    font-size: 1.3em;
+    margin: 15px 0px;
+    font-size: 1.1em;
     text-align: justify;
     line-height: 1.5em;
 }
 
 main article > aside {
-    background-color: rgba(29, 29, 204, 0.993);
+    background-color: #1E3A5F;
     color: white;
-    padding: 15px;
+    padding: 10px;
     border-radius: 10px;
-    box-shadow: 3px 3px 5px gray;
+    box-shadow: 3px 3px 8px black;
+
 }
 
+main aside > ul {
+    list-style-type: '\2705\00A0';
+    list-style-position: inside;
+    columns: 2;
+
+
+}
+
+main aside > h3 {
+    color: white;
+    padding: 10px;
+    margin: -10px -10px 0px 0px;
+}
 footer {
-    background-color: darkblue;
+    background-color: #31205C;
     color: white;
     text-align: center;
-    padding: 0.5em;
+    padding: 5px;
+    font-size: 0.8em;
 }
