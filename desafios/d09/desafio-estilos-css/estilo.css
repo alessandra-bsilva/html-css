@@ -1,0 +1,12 @@
+@charset "UTF-8";
+/* Regra de acentuação caso haja problema*/
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+p{
+    font-size: 18px;
+    color: darkgreen;
+}
